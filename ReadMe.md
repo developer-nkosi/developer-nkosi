@@ -17,6 +17,9 @@ I am always curious to know more on things that i don't know about. It ain't FOM
 😄 &nbsp;Pronouns: **he / him**  
 ⚡ &nbsp;Fun fact: **I like my coffee like I like my IDEs…  Dark and free**
 
+[![GitHubCard](https://githubcard.com/developer-nkosi.svg)](https://githubcard.com/developer-nkosi/card?utm_source=github&utm_medium=readme)
+
+
 ### 🛠️ Tech Stack
 
 <p align="left">
