@@ -24,4 +24,3 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=developer-nkosi&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=developer-nkosi">GitSkins</a></sub>
