@@ -1,6 +1,6 @@
 [![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+developer-nkosi+%F0%9F%91%8B&style=hero)](https://gitshine.com/widgets)
 
-- 🔭 I'm working on linux
+- I'm working on linux
 
 ## Tech I use
 
